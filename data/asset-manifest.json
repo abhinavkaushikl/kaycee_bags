@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-07",
+  "generated": "2026-12-25",
   "bags": [
     {
       "sku": "PTB-ORG-01",
@@ -376,6 +376,25 @@
         1303
       ],
       "front": "/bags/bag-slate-twin-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "FGF-TOT-01",
+      "slug": "festive-tote",
+      "name": "Silicone Bucket Tote with Charms",
+      "colour": "Festive Red",
+      "accentHex": "#A80304",
+      "resolutionGrade": "web-ok",
+      "hangPoint": [
+        0.4782,
+        0.0025
+      ],
+      "intrinsic": [
+        1329,
+        1202
+      ],
+      "front": "/bags/bag-festive-tote-front.png",
       "chain": null,
       "chainFallback": "css-crop"
     }

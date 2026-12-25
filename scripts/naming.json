@@ -20,7 +20,8 @@
     { "sku": "PTB-PNK-03", "slug": "nude-bucket" },
     { "sku": "PTB-GRN-01", "slug": "sage-grid" },
     { "sku": "PTB-GRN-02", "slug": "green-room" },
-    { "sku": "PTB-SGE-01", "slug": "slate-twin" }
+    { "sku": "PTB-SGE-01", "slug": "slate-twin" },
+    { "sku": "FGF-TOT-01", "slug": "festive-tote" }
   ],
   "charms": [
     { "sku": "FGF-CHM-01",  "slug": "lemon-soda" },

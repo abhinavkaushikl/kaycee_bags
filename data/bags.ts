@@ -312,6 +312,18 @@ const COPY: BagCopy[] = [
     chapter: false,
     alt: 'Slate grey twin-compartment quilted puffer tote with tan leather handles',
   },
+  {
+    slug: 'festive-tote',
+    nameTop: 'FESTIVE',
+    nameBottom: 'TOTE',
+    line: 'Firecracker-red silicone, cut-out handle, six charms already on board. Rinse it under the tap and go again.',
+    flipHeadline: ['CHARM', 'LOADED'],
+    flipLine: 'Dumpling, mooncake, a very small bomb. Swap them around until it looks like you.',
+    theme: { bg: '#D22A22', frame: '#3FA34D', ink: '#FFFFFF', accent: '#F7C948' },
+    chainFocus: [50, 28],
+    chapter: false,
+    alt: 'Red silicone bucket tote with a round cut-out handle and six FunGooFun charms across the front',
+  },
 ];
 
 function merge(copy: BagCopy): Bag {
