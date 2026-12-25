@@ -49,3 +49,8 @@ __pycache__/
 *.db
 *.db-shm
 *.db-wal
+
+# google drive credentials
+.gdrive-creds.json
+.gdrive-client-secret.json
+.gdrive-service-key.json

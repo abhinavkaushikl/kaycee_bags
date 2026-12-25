@@ -70,7 +70,45 @@ Worth a check against the supplier's line sheet before these go live on a produc
 ## Re-running
 
 ```bash
-/tmp/claude-501/catalogenv/bin/python tools/batch.py     # regenerate everything
+../.venv/bin/python tools/batch.py                       # regenerate everything
+../.venv/bin/python tools/batch.py --only PTB-0108       # just these SKUs
 ```
 
+`batch.py` merges into `catalog.json` rather than replacing it, so `--only`
+leaves every other product untouched.
+
 Per-SKU matting tweaks live in `OVERRIDES` at the top of `tools/engine.py`.
+
+## Adding new product shots
+
+New images arrive through a Google Drive folder rather than WhatsApp. Name each
+file so the pipeline can read its own metadata:
+
+```
+{SKU}_{line}_{colour}_{shotType}.{jpg|jpeg|png}
+
+PTB-BLU-01_puffer_SkyBlue_product.jpg
+FGF-NEW-02_fungoofun_LemonYellow_lifestyle.png
+```
+
+`line` is `puffer`, `fungoofun` or `home`; `shotType` is `product` or
+`lifestyle`; `colour` is PascalCase. Anything that does not match is reported
+and skipped, never guessed at.
+
+Then, from the repo root — with `.venv/bin/python`, never a bare `python3`.
+The render stage needs `rembg`, which only the venv has, and by the time a
+run reaches it `tools/cuts.json` and `01_split/` have already been written.
+
+```bash
+.venv/bin/python scripts/sync-catalog.py --dry-run   # what would change
+.venv/bin/python scripts/sync-catalog.py             # download, cut, render, export
+```
+
+That pulls new files into `00_source/`, writes a full-frame cut per image into
+`tools/cuts.json`, renders every treatment, and runs `scripts/export-assets.py`.
+A new SKU reaches `catalog.json` on its own, but putting it **on the page** is
+still a hand edit — the run prints the `scripts/naming.json` line and the
+`data/bags.ts` COPY block it needs.
+
+One image is assumed to hold one product. Multi-product grid sheets still need
+their row/column boxes added to `tools/split_plan.json` by hand.

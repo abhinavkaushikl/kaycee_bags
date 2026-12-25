@@ -1,14 +1,26 @@
-import sys, os, json, time, re
-sys.path.insert(0,'/tmp/claude-501/-Users-abhinav-kaycee-bag-shumela/ee7707e9-3d0d-4b9f-8a26-dd322e29ea16/scratchpad/tools')
+import sys, os, json, time, re, argparse
+TOOLS=os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, TOOLS)
 import numpy as np
 from PIL import Image
 import engine as E
 
-ROOT="/Users/abhinav/kaycee-bag-shumela/Bag_catalog_pictures/"
+ROOT=os.path.dirname(TOOLS)+"/"
 SPLIT=ROOT+"01_split/"; CUT=ROOT+"02_cutout/"; CAT=ROOT+"03_catalog/"
-SCR="/tmp/claude-501/-Users-abhinav-kaycee-bag-shumela/ee7707e9-3d0d-4b9f-8a26-dd322e29ea16/scratchpad/"
 for d in [CUT]+[CAT+x for x in ("white","studio","tint","lifestyle")]: os.makedirs(d, exist_ok=True)
-cuts=json.load(open(SCR+"tools/cuts.json"))
+
+ap=argparse.ArgumentParser(description="Render catalog images from 01_split cuts.")
+ap.add_argument("--only", help="comma-separated SKUs to process; default is all")
+ap.add_argument("--cuts", default=TOOLS+"/cuts.json", help="cuts manifest to read")
+ARGS=ap.parse_args()
+
+cuts=json.load(open(ARGS.cuts))
+if ARGS.only:
+    want={s.strip().upper() for s in ARGS.only.split(",") if s.strip()}
+    cuts=[c for c in cuts if c["id"].upper() in want]
+    missing=want-{c["id"].upper() for c in cuts}
+    if missing: sys.exit(f"not in {ARGS.cuts}: {', '.join(sorted(missing))}")
+TOTAL=len(cuts)
 
 PRODUCT_RENDS=[("white","1x1",2000),("white","1x1",1000),("white","1x1",500),("white","1x1",250),
                ("white","3x4",1200),("studio","1x1",2000),("studio","1x1",1000),("studio","3x4",1200),
@@ -54,12 +66,21 @@ for i,c in enumerate(cuts,1):
             cutPx=[c["w"],c["h"]],
             resolutionGrade=("production" if cut_px>=700 else "web-ok" if cut_px>=380 else "reshoot"),
             cutoutMaster=master, images=sorted(files)))
-        print(f"[{i:2}/36] {sku:13} {c['kind']:9} {c['w']}x{c['h']} -> {len(files)} files  {time.time()-t:.1f}s", flush=True)
+        print(f"[{i:2}/{TOTAL}] {sku:13} {c['kind']:9} {c['w']}x{c['h']} -> {len(files)} files  {time.time()-t:.1f}s", flush=True)
     except Exception as ex:
-        print(f"[{i:2}/36] {sku:13} FAILED: {type(ex).__name__}: {ex}", flush=True)
+        print(f"[{i:2}/{TOTAL}] {sku:13} FAILED: {type(ex).__name__}: {ex}", flush=True)
+
+# Merge into any existing catalog so a partial run (--only) keeps the rest.
+CATALOG=ROOT+"catalog.json"
+products=[]
+if os.path.exists(CATALOG):
+    products=json.load(open(CATALOG)).get("products",[])
+by_sku={p["sku"]:p for p in products}
+for p in manifest: by_sku[p["sku"]]=p
+merged=sorted(by_sku.values(), key=lambda p:p["sku"])
 
 json.dump(dict(generated=time.strftime("%Y-%m-%d"), brand="Kaycee",
                lines={"puffer":"Puffer Bag Collection","fungoofun":"FunGooFun Accessories","home":"Home & Living"},
-               count=len(manifest), products=manifest),
-          open(ROOT+"catalog.json","w"), indent=2)
-print(f"\nDONE {len(manifest)} products in {time.time()-t0:.0f}s -> {ROOT}catalog.json")
+               count=len(merged), products=merged),
+          open(CATALOG,"w"), indent=2)
+print(f"\nDONE {len(manifest)} processed, {len(merged)} total in {time.time()-t0:.0f}s -> {CATALOG}")
