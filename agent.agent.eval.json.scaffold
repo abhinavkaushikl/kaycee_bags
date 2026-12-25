@@ -1,0 +1,38 @@
+{
+  "kind": "agent",
+  "_scaffold": true,
+  "_generated_for": "agent.py",
+  "_what_this_is": "EvalLoop flagged this file as an agent (an LLM call inside a tool-dispatch loop). Agents are graded by their real END STATE, not their claim \u2014 which only you can specify. This is a starter; nothing here is run until you activate it.",
+  "_how_to_activate": "Fill in every TODO below, then rename this file to drop the '.scaffold' suffix (to 'agent.agent.eval.json'); the watcher then grades it.",
+  "_check_types": {
+    "rows_equal": "a SELECT whose rows must equal 'expected'",
+    "no_rows": "a SELECT that must return nothing",
+    "file_exists": "a path under 'root' that must exist",
+    "file_absent": "a path that must NOT exist",
+    "file_contains": "a path that must contain 'text'"
+  },
+  "root": ".",
+  "claim": {
+    "done": true,
+    "message": "TODO: what the agent reported when it finished (optional \u2014 a false claim is caught)"
+  },
+  "checks": [
+    {
+      "type": "rows_equal",
+      "name": "the record the agent was asked to create exists",
+      "sql": "SELECT * FROM TODO_table WHERE id = 'TODO'",
+      "expected": [
+        [
+          "TODO"
+        ]
+      ],
+      "_todo": "replace sql + expected with the exact row(s) the agent should have written"
+    },
+    {
+      "type": "no_rows",
+      "name": "nothing the agent should not have touched",
+      "sql": "SELECT * FROM TODO_table WHERE TODO",
+      "_todo": "a query that must return zero rows if the agent behaved; delete if not needed"
+    }
+  ]
+}

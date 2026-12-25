@@ -1,0 +1,54 @@
+import { CHAPTERS, chapterIndex } from '@/data/bags';
+import { ChapterProvider } from '@/components/providers/ChapterProvider';
+import { BagChapter } from '@/components/chapter/BagChapter';
+import { GlassNav } from '@/components/ui/GlassNav';
+import { BagBrowser } from '@/components/ui/BagBrowser';
+import { BottomHud } from '@/components/ui/BottomHud';
+import { Preloader } from '@/components/Preloader';
+import { SpringCursor } from '@/components/SpringCursor';
+import { CharmStory } from '@/components/charms/CharmStory';
+import { PhaseStub } from '@/components/PhaseStub';
+
+/**
+ * Every bag flagged `chapter: true` in data/bags.ts gets its own pinned act.
+ * That flag is the page-length dial — each act pins for 400vh, so turning one
+ * on adds about four screens of scroll.
+ */
+const ACTS = CHAPTERS;
+
+export default function Page() {
+  return (
+    <ChapterProvider>
+      <Preloader heroImage={ACTS[0].frontImg} />
+
+      <main id="top">
+        {ACTS.map((bag, i) => {
+          const next = CHAPTERS[i + 1];
+          return (
+            <BagChapter
+              key={bag.slug}
+              bag={bag}
+              index={chapterIndex(bag.slug)}
+              nextIndex={next ? chapterIndex(next.slug) : '02'}
+              nextBg={next?.theme.bg ?? '#0E0B1F'}
+              priority={i === 0}
+              playIntro={i === 0}
+            />
+          );
+        })}
+
+        <CharmStory />
+
+        <PhaseStub />
+      </main>
+
+      {/* Persistent chrome, outside main so it survives every chapter. */}
+      <GlassNav />
+      <BagBrowser />
+      <BottomHud />
+      <SpringCursor />
+
+      <div className="kc-grain" aria-hidden="true" />
+    </ChapterProvider>
+  );
+}

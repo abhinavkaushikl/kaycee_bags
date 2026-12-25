@@ -1,0 +1,76 @@
+# Kaycee — Catalogue Image Set
+
+36 products cut from 17 WhatsApp images, cut out, colour-corrected and staged on
+three background treatments at e-commerce sizes. `catalog.json` is the machine-readable
+manifest and is the file the storefront should read.
+
+## Folders
+
+| Folder | What it is |
+|---|---|
+| `00_source/` | Untouched WhatsApp originals, kept for provenance |
+| `01_split/` | Raw cuts — one product per file, no processing |
+| `02_cutout/` | **Transparent PNG masters.** Re-stage from these, never from the JPGs |
+| `03_catalog/white/` | Pure `#FFFFFF` + contact shadow — PDP / PLP standard |
+| `03_catalog/studio/` | Warm gradient backdrop + floor reflection — hero & campaign |
+| `03_catalog/tint/` | Backdrop tinted from each product's own colour — category tiles |
+| `03_catalog/lifestyle/` | On-model and in-situ shots, graded and aspect-cropped |
+
+## Naming
+
+```
+{sku}-{aspect}-{width}.{webp|jpg}      e.g.  ptb-0108-1x1-2000.webp
+```
+
+Every rendition ships as **WebP** (serve this) and **JPEG** (fallback).
+
+| Treatment | Aspects / widths |
+|---|---|
+| white | 1x1 @ 2000, 1000, 500, 250 · 3x4 @ 1200 |
+| studio | 1x1 @ 2000, 1000 · 3x4 @ 1200 |
+| tint | 1x1 @ 1000, 500 |
+| lifestyle | 3x4 @ 1200 · 1x1 @ 1000 · 16x9 @ 1600 |
+
+## What the pipeline does
+
+1. **Split** — gutters detected per source; the 9-up SKU sheet is cut on measured row/column
+   boundaries, not guesses. Screenshot furniture (the "13 of 48" pill, SKU captions,
+   neighbouring tiles) is cropped out.
+2. **Cut out** — `rembg/u2net` with alpha matting. Four FunGooFun charms use a border
+   flood-key instead, because their lanyards are the same hue as the designed backdrop
+   block and a neural matte drops them. Handle and strap holes stay transparent;
+   interior holes are never filled.
+3. **Colour** — white balance is estimated from each shot's own backdrop, and **skipped
+   when that backdrop is coloured** so a blue block can't drag a product yellow.
+   Edge pixels are decontaminated against the measured backdrop to kill halos.
+4. **Normalise** — every product is scaled to the same share of frame and optically
+   centred. Scale accounts for visual mass, so a bag with tall thin straps doesn't
+   shrink to fit its bounding box. This consistency is what makes the grid read as premium.
+5. **Stage** — contact shadow plus ambient shadow; reflection on the studio treatment.
+
+## Resolution grades (`resolutionGrade` in catalog.json)
+
+| Grade | SKUs | Meaning |
+|---|---|---|
+| `production` | 7 | Sharp at full PDP zoom |
+| `web-ok` | 6 | Fine to ~1000px; soft at full zoom |
+| `reshoot` | 23 | Cut from grid screenshots at ~290–360px — upscaled |
+
+The `reshoot` set is **the main gap before launch.** Upscaling cannot invent detail that
+was never captured, and a Zalando-tier PDP zoom will expose it. Request the original
+assets from the supplier keyed by SKU, drop them into `01_split/` under the same
+filename, and re-run the pipeline — nothing else changes.
+
+## Needs confirmation
+
+SKU↔image mapping for the nine red bags (`PTB-0104 … PTB-0172`) was read from captions
+that wrap across two lines in the source sheet. They are assigned in reading order.
+Worth a check against the supplier's line sheet before these go live on a product page.
+
+## Re-running
+
+```bash
+/tmp/claude-501/catalogenv/bin/python tools/batch.py     # regenerate everything
+```
+
+Per-SKU matting tweaks live in `OVERRIDES` at the top of `tools/engine.py`.

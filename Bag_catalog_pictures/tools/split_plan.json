@@ -1,0 +1,40 @@
+{
+  "20.07.08":      {"file":"WhatsApp Image 2026-10-06 at 20.07.08.jpeg","cuts":[{"id":"PTB-RED-HERO","box":[0,0,1170,1159],"kind":"lifestyle","line":"puffer","color":"Scarlet Red","name":"Glossy Puffer Shoulder Tote"}]},
+  "20.07.09_1":    {"file":"WhatsApp Image 2026-10-06 at 20.07.09 (1).jpeg","cuts":[
+      {"id":"PTB-TAN-01","box":[77,0,383,346],"kind":"product","line":"puffer","color":"Caramel Tan","name":"Pleated Puffer Hobo"},
+      {"id":"PTB-TAN-02","box":[408,0,759,346],"kind":"product","line":"puffer","color":"Camel","name":"Slouch Puffer Hobo"},
+      {"id":"PTB-TAN-03","box":[784,0,1136,346],"kind":"product","line":"puffer","color":"Amber","name":"Chain Puffer Bucket"}]},
+  "20.07.09":      {"file":"WhatsApp Image 2026-10-06 at 20.07.09.jpeg","cuts":[{"id":"PTB-CRM-01","box":[0,0,998,1030],"kind":"product","line":"puffer","color":"Ivory Cream","name":"Quilted Puffer Boston Bag"}]},
+  "20.07.10_2":    {"file":"WhatsApp Image 2026-10-06 at 20.07.10 (2).jpeg","grid":{"cols":[[32,326],[344,640],[664,963]],"rows":[[16,320],[438,737],[854,1159]],
+      "ids":["PTB-0104","PTB-0108","PTB-0120","PTB-0122","PTB-0133","PTB-0134","PTB-0136","PTB-0171","PTB-0172"],
+      "kinds":["lifestyle","product","product","product","product","product","product","lifestyle","lifestyle"],
+      "names":["Quilted Puffer Mini Tote","Rounded Puffer Hobo","Gathered Puffer Hobo","Bow Puffer Top-Handle","Petal Puffer Shoulder Bag","Petal Puffer Hobo","Quilted Puffer Tote","Crescent Puffer Shoulder Bag","Colourblock Puffer Weekender"],
+      "line":"puffer","color":"Scarlet Red"}},
+  "20.07.10_1":    {"file":"WhatsApp Image 2026-10-06 at 20.07.10 (1).jpeg","cuts":[
+      {"id":"PTB-PNK-01","box":[38,46,393,357],"kind":"product","line":"puffer","color":"Blush Pink","name":"Quilted Puffer Boston Bag"},
+      {"id":"PTB-PNK-02","box":[406,0,759,357],"kind":"product","line":"puffer","color":"Rose Pink","name":"Gathered Puffer Bucket"},
+      {"id":"PTB-PNK-03","box":[789,0,1149,357],"kind":"product","line":"puffer","color":"Nude Beige","name":"Petal Puffer Bucket"}]},
+  "20.07.10":      {"file":"WhatsApp Image 2026-10-06 at 20.07.10.jpeg","cuts":[
+      {"id":"PTB-GRN-01","box":[50,0,390,349],"kind":"product","line":"puffer","color":"Sage Green","name":"Quilted Puffer Boston Bag"},
+      {"id":"PTB-GRN-02","box":[448,0,726,349],"kind":"product","line":"puffer","color":"Sage Green","name":"Gathered Puffer Tote"},
+      {"id":"PTB-PNK-04","box":[790,0,1127,349],"kind":"lifestyle","line":"puffer","color":"Blush Pink","name":"Padded Puffer Carry Tote"}]},
+  "20.07.11_1":    {"file":"WhatsApp Image 2026-10-06 at 20.07.11 (1).jpeg","cuts":[{"id":"PTB-SGE-01","box":[39,0,330,348],"kind":"product","line":"puffer","color":"Sage Green","name":"Quilted Puffer Tote with Leather Handles"}]},
+  "20.07.11":      {"file":"WhatsApp Image 2026-10-06 at 20.07.11.jpeg","cuts":[{"id":"PTB-BLK-01","box":[270,18,575,310],"kind":"product","line":"puffer","color":"Black / Fuchsia","name":"Glossy Puffer Shopper Tote"}]},
+  "20.07.12_1":    {"file":"WhatsApp Image 2026-10-06 at 20.07.12 (1).jpeg","cuts":[{"id":"PTB-SGE-02","box":[103,26,908,856],"kind":"product","line":"puffer","color":"Sage / Blush","name":"Colourblock Puffer Boston Bag"}]},
+  "20.07.12_2":    {"file":"WhatsApp Image 2026-10-06 at 20.07.12 (2).jpeg","cuts":[{"id":"DDH-0022","box":[131,275,717,848],"kind":"lifestyle","line":"home","color":"Cognac Brown","name":"Quilted Leather Lounge Cushion"}]},
+  "20.07.12":      {"file":"WhatsApp Image 2026-10-06 at 20.07.12.jpeg","cuts":[{"id":"PTB-ORG-01","box":[176,81,975,880],"kind":"product","line":"puffer","color":"Marigold Orange","name":"Petal Puffer Bucket with Chain"}]},
+  "20.07.13":      {"file":"WhatsApp Image 2026-10-06 at 20.07.13.jpeg","cuts":[{"id":"PBP-0065","box":[277,180,1080,985],"kind":"product","line":"puffer","color":"Black / Orange","name":"Puffer Commuter Backpack"}]},
+  "20.07.14_1":    {"file":"WhatsApp Image 2026-10-06 at 20.07.14 (1).jpeg","cuts":[
+      {"id":"FGF-CHM-01","box":[21,174,257,677],"kind":"product","line":"fungoofun","color":"Lemon Soda","name":"Silicone Luggage Charm Pouch"},
+      {"id":"FGF-CHM-02","box":[317,174,576,677],"kind":"product","line":"fungoofun","color":"Strawberry Velvet","name":"Silicone Luggage Charm Pouch"},
+      {"id":"FGF-CHM-03","box":[590,174,824,677],"kind":"product","line":"fungoofun","color":"Brown Sugar Boba","name":"Silicone Luggage Charm Pouch"},
+      {"id":"FGF-CHM-04","box":[910,174,1148,677],"kind":"product","line":"fungoofun","color":"Sea Salt Cream","name":"Silicone Luggage Charm Pouch"}]},
+  "20.07.14":      {"file":"WhatsApp Image 2026-10-06 at 20.07.14.jpeg","cuts":[
+      {"id":"FGF-TOT-01","box":[108,190,560,580],"kind":"lifestyle","line":"fungoofun","color":"Festive Red","name":"Silicone Bucket Tote with Charms"},
+      {"id":"FGF-CHM-SET","box":[610,300,960,540],"kind":"product","line":"fungoofun","color":"Multi","name":"Decorative Charm Set"}]},
+  "20.07.15":      {"file":"WhatsApp Image 2026-10-06 at 20.07.15.jpeg","cuts":[
+      {"id":"FGF-BXG-01","box":[168,158,647,931],"kind":"product","line":"fungoofun","color":"Flame Orange","name":"Boxing Glove Crossbody Pouch"},
+      {"id":"FGF-BXG-02","box":[673,158,1040,931],"kind":"product","line":"fungoofun","color":"Flame Orange","name":"Boxing Glove Crossbody Pouch"}]},
+  "20.07.16_1":    {"file":"WhatsApp Image 2026-10-06 at 20.07.16 (1).jpeg","cuts":[{"id":"FGF-ARM-01","box":[190,186,460,516],"kind":"product","line":"fungoofun","color":"Macaron Sand","name":"Armband Phone Pouch"}]},
+  "20.07.16":      {"file":"WhatsApp Image 2026-10-06 at 20.07.16.jpeg","cuts":[{"id":"FGF-MIN-01","box":[140,405,490,690],"kind":"product","line":"fungoofun","color":"Lacquer Red","name":"Embossed Mini Top-Handle Bag"}]}
+}

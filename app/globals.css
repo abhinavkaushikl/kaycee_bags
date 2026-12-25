@@ -1,0 +1,195 @@
+@import 'tailwindcss';
+
+/* ---------------------------------------------------------------------------
+   KAYCEI design tokens.
+   Theme colours are per-bag and set as inline custom properties on each
+   chapter, so they can be animated as wipes rather than swapped hard.
+   --------------------------------------------------------------------------- */
+
+@theme {
+  --color-ink: #0e0b1f;
+  --color-paper: #ffffff;
+  --color-valencia: #ff8a1f;
+  --color-lavender: #a78bfa;
+  --color-hotpink: #ff4f9a;
+  --color-cobalt: #2f5bff;
+  --color-lime: #c6f432;
+  --color-butter: #ffe066;
+
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+
+  /* The inset frame radius from the reference. */
+  --radius-frame: 28px;
+
+  --ease-kaycei: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-overshoot: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-drop: cubic-bezier(0.55, 0.06, 0.68, 1);
+}
+
+:root {
+  /* Live chapter theme. Overwritten per section; these are the phase-1 defaults
+     so anything rendered outside a chapter still has somewhere to read from. */
+  --bag-bg: #ff8a1f;
+  --bag-frame: #a78bfa;
+  --bag-ink: #ffffff;
+  --bag-accent: #ff4f9a;
+
+  --frame-inset: 14px;
+  --hud-height: 64px;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --frame-inset: 8px;
+    --hud-height: 56px;
+  }
+}
+
+html {
+  /* Lenis drives scrolling; native smooth would fight it. */
+  scroll-behavior: auto;
+  background: var(--color-ink);
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-display);
+  font-synthesis-weight: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+
+/* Lenis wants the wrapper to not clip. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* ---- typography ---------------------------------------------------------- */
+
+.kc-display {
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 0.8;
+  text-transform: uppercase;
+  /* Headline words are split per letter; keep the browser from hyphenating. */
+  hyphens: none;
+}
+
+.kc-eyebrow {
+  font-weight: 500;
+  font-size: clamp(0.5rem, 0.72vw, 0.625rem);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.kc-body {
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.45;
+}
+
+/* ---- glass --------------------------------------------------------------- */
+
+/* Only ever applied to fixed/sticky layers. Blurring a scrolling container
+   repaints the whole thing every frame and tanks mobile. */
+.kc-glass {
+  background: color-mix(in srgb, white 14%, transparent);
+  backdrop-filter: blur(20px) saturate(1.3);
+  -webkit-backdrop-filter: blur(20px) saturate(1.3);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.28),
+    inset 0 -1px 0 rgb(0 0 0 / 0.06),
+    0 18px 40px -22px rgb(0 0 0 / 0.5);
+}
+
+.kc-glass-strong {
+  background: color-mix(in srgb, white 18%, transparent);
+  backdrop-filter: blur(28px) saturate(1.4);
+  -webkit-backdrop-filter: blur(28px) saturate(1.4);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.35),
+    0 24px 60px -30px rgb(0 0 0 / 0.6);
+}
+
+/* ---- focus --------------------------------------------------------------- */
+
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-paper);
+  outline-offset: 3px;
+  border-radius: 999px;
+}
+
+/* ---- grain --------------------------------------------------------------- */
+
+/* Fixed and pointer-events-none, never attached to anything that scrolls. */
+.kc-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+  /* No mix-blend-mode: a full-screen blend forces the compositor to re-blend
+     everything beneath it every frame. Plain opacity reads near enough. */
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---- layering -----------------------------------------------------------
+   Systemic layers only. Nothing else in the app sets a z-index.
+     1  chapter canvas + headline back half
+     2  product
+     3  grain + headline front half
+     4  chapter-local UI (callouts, index)
+     5  persistent HUD + nav
+     6  preloader
+     7  navigation curtain
+   -------------------------------------------------------------------------- */
+
+.kc-layer-canvas { z-index: 1; }
+.kc-layer-product { z-index: 2; }
+.kc-layer-front { z-index: 3; }
+.kc-layer-chrome { z-index: 4; }
+.kc-layer-hud { z-index: 5; }
+.kc-layer-preloader { z-index: 6; }
+.kc-layer-curtain { z-index: 7; }
+
+/* ---- reduced motion ------------------------------------------------------
+   The static fallback. Everything that would have moved is placed at its
+   resting state and cross-fades instead.
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .kc-reduced-hide {
+    display: none !important;
+  }
+
+  .kc-reduced-static {
+    position: relative !important;
+    transform: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+    clip-path: none !important;
+  }
+}
+
+::selection {
+  background: var(--bag-accent);
+  color: var(--color-paper);
+}
