@@ -112,3 +112,18 @@ still a hand edit — the run prints the `scripts/naming.json` line and the
 
 One image is assumed to hold one product. Multi-product grid sheets still need
 their row/column boxes added to `tools/split_plan.json` by hand.
+
+### Without Google Drive
+
+Drive is optional. Copy correctly-named files straight into `00_source/` and
+skip the download stage entirely:
+
+```bash
+cp ~/photos/PTB-BLU-01_puffer_SkyBlue_product.jpg Bag_catalog_pictures/00_source/
+.venv/bin/python scripts/sync-catalog.py --skip-drive --dry-run
+.venv/bin/python scripts/sync-catalog.py --skip-drive
+```
+
+Everything downstream is identical — the Drive stage only ever puts files in
+`00_source/`. Running with Drive credentials absent fails at that first stage
+with setup instructions rather than a traceback.
