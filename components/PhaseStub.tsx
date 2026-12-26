@@ -3,9 +3,10 @@
 /**
  * Where phases 2–4 will land.
  *
- * This exists so phase 1 is a page rather than a fragment: the Valencia act's
- * exit wipe needs somewhere to wipe *to*, the nav's Charms / Story / Shop links
- * need real anchors, and the scroll-progress bar needs a real document end.
+ * This exists so phase 1 is a page rather than a fragment: the first act's exit
+ * wipe needs somewhere to wipe *to*, the nav's Shop link needs a real anchor,
+ * and the scroll-progress bar needs a real document end. Story is a real
+ * section now (components/founder), so this only holds #shop.
  * Delete it when phase 4 goes in.
  */
 
@@ -14,7 +15,7 @@ import { PillCta } from '@/components/ui/PillCta';
 
 const QUEUE = [
   {
-    id: 'story',
+    id: 'all-bags',
     phase: '04',
     title: 'All the bags',
     detail: `${BAGS.length - CHAPTERS.length} more cut-outs join these ${CHAPTERS.length} in a Matter.js pile you can drag and throw.`,

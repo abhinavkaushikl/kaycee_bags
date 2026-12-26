@@ -7,6 +7,7 @@ import { BottomHud } from '@/components/ui/BottomHud';
 import { Preloader } from '@/components/Preloader';
 import { SpringCursor } from '@/components/SpringCursor';
 import { KidsSection } from '@/components/kids/KidsSection';
+import { FounderStory } from '@/components/founder/FounderStory';
 import { PhaseStub } from '@/components/PhaseStub';
 
 /**
@@ -38,6 +39,8 @@ export default function Page() {
         })}
 
         <KidsSection />
+
+        <FounderStory />
 
         <PhaseStub />
       </main>
