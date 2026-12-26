@@ -115,6 +115,7 @@ def main() -> None:
                 "slug": slug,
                 "name": product["name"],
                 "colour": product["colour"],
+                "line": product.get("line", "puffer"),
                 "accentHex": product.get("accentHex"),
                 "resolutionGrade": product["resolutionGrade"],
                 "hangPoint": pivot,

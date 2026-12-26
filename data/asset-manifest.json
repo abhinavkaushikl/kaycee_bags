@@ -6,6 +6,7 @@
       "slug": "valencia-orange",
       "name": "Petal Puffer Bucket with Chain",
       "colour": "Marigold Orange",
+      "line": "puffer",
       "accentHex": "#E16A00",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -24,6 +25,7 @@
       "slug": "cherry-gloss",
       "name": "Gathered Puffer Hobo",
       "colour": "Scarlet Red",
+      "line": "puffer",
       "accentHex": "#A70000",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -43,6 +45,7 @@
       "slug": "butter-boston",
       "name": "Quilted Puffer Boston Bag",
       "colour": "Ivory Cream",
+      "line": "puffer",
       "accentHex": "#8D7859",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -62,6 +65,7 @@
       "slug": "sage-mode",
       "name": "Colourblock Puffer Boston Bag",
       "colour": "Sage / Blush",
+      "line": "puffer",
       "accentHex": "#3E5939",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -81,6 +85,7 @@
       "slug": "night-shift",
       "name": "Glossy Puffer Shopper Tote",
       "colour": "Black / Fuchsia",
+      "line": "puffer",
       "accentHex": "#EC5083",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -100,6 +105,7 @@
       "slug": "caramel-swirl",
       "name": "Slouch Puffer Hobo",
       "colour": "Camel",
+      "line": "puffer",
       "accentHex": "#894B23",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -119,6 +125,7 @@
       "slug": "blackout-pack",
       "name": "Puffer Commuter Backpack",
       "colour": "Black / Orange",
+      "line": "puffer",
       "accentHex": null,
       "resolutionGrade": "production",
       "hangPoint": [
@@ -138,6 +145,7 @@
       "slug": "amber-pleat",
       "name": "Pleated Puffer Hobo",
       "colour": "Caramel Tan",
+      "line": "puffer",
       "accentHex": "#BF4800",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -157,6 +165,7 @@
       "slug": "copper-chain",
       "name": "Chain Puffer Bucket",
       "colour": "Amber",
+      "line": "puffer",
       "accentHex": "#D46000",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -175,6 +184,7 @@
       "slug": "scarlet-pillow",
       "name": "Rounded Puffer Hobo",
       "colour": "Scarlet Red",
+      "line": "puffer",
       "accentHex": "#960B0C",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -194,6 +204,7 @@
       "slug": "ribbon-drop",
       "name": "Bow Puffer Top-Handle",
       "colour": "Scarlet Red",
+      "line": "puffer",
       "accentHex": "#A20000",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -213,6 +224,7 @@
       "slug": "petal-red",
       "name": "Petal Puffer Shoulder Bag",
       "colour": "Scarlet Red",
+      "line": "puffer",
       "accentHex": "#9A0709",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -232,6 +244,7 @@
       "slug": "crimson-bloom",
       "name": "Petal Puffer Hobo",
       "colour": "Scarlet Red",
+      "line": "puffer",
       "accentHex": "#97090D",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -251,6 +264,7 @@
       "slug": "quilt-stack",
       "name": "Quilted Puffer Tote",
       "colour": "Scarlet Red",
+      "line": "puffer",
       "accentHex": "#A90008",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -270,6 +284,7 @@
       "slug": "blush-boston",
       "name": "Quilted Puffer Boston Bag",
       "colour": "Blush Pink",
+      "line": "puffer",
       "accentHex": "#7F4C3C",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -289,6 +304,7 @@
       "slug": "rose-cloud",
       "name": "Gathered Puffer Bucket",
       "colour": "Rose Pink",
+      "line": "puffer",
       "accentHex": "#994C49",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -308,6 +324,7 @@
       "slug": "nude-bucket",
       "name": "Petal Puffer Bucket",
       "colour": "Nude Beige",
+      "line": "puffer",
       "accentHex": "#B47D62",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -327,6 +344,7 @@
       "slug": "sage-grid",
       "name": "Quilted Puffer Boston Bag",
       "colour": "Sage Green",
+      "line": "puffer",
       "accentHex": "#3F5839",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -346,6 +364,7 @@
       "slug": "green-room",
       "name": "Gathered Puffer Tote",
       "colour": "Sage Green",
+      "line": "puffer",
       "accentHex": "#758363",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -365,6 +384,7 @@
       "slug": "slate-twin",
       "name": "Quilted Puffer Tote with Leather Handles",
       "colour": "Sage Green",
+      "line": "puffer",
       "accentHex": "#77594D",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -384,6 +404,7 @@
       "slug": "festive-tote",
       "name": "Silicone Bucket Tote with Charms",
       "colour": "Festive Red",
+      "line": "fungoofun",
       "accentHex": "#A80304",
       "resolutionGrade": "web-ok",
       "hangPoint": [
@@ -403,6 +424,7 @@
       "slug": "bubblegum-pink-1284",
       "name": "Puffer Bag (Bubblegum Pink)",
       "colour": "Bubblegum Pink",
+      "line": "puffer",
       "accentHex": "#D75067",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -422,6 +444,7 @@
       "slug": "lilac-purple-1284",
       "name": "Puffer Bag (Lilac Purple)",
       "colour": "Lilac Purple",
+      "line": "puffer",
       "accentHex": "#8851A5",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -441,6 +464,7 @@
       "slug": "silver-1284",
       "name": "Puffer Bag (Silver)",
       "colour": "Silver",
+      "line": "puffer",
       "accentHex": null,
       "resolutionGrade": "production",
       "hangPoint": [
@@ -460,6 +484,7 @@
       "slug": "lilac-purple-1285",
       "name": "Puffer Bag (Lilac Purple)",
       "colour": "Lilac Purple",
+      "line": "puffer",
       "accentHex": "#8F539B",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -479,6 +504,7 @@
       "slug": "silver-1285",
       "name": "Puffer Bag (Silver)",
       "colour": "Silver",
+      "line": "puffer",
       "accentHex": null,
       "resolutionGrade": "production",
       "hangPoint": [
@@ -498,6 +524,7 @@
       "slug": "lavender-1289",
       "name": "Puffer Bag (Lavender)",
       "colour": "Lavender",
+      "line": "puffer",
       "accentHex": "#8C50A5",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -517,6 +544,7 @@
       "slug": "silver-1289",
       "name": "Puffer Bag (Silver)",
       "colour": "Silver",
+      "line": "puffer",
       "accentHex": null,
       "resolutionGrade": "production",
       "hangPoint": [
@@ -536,6 +564,7 @@
       "slug": "lilac-purple-1290",
       "name": "Puffer Bag (Lilac Purple)",
       "colour": "Lilac Purple",
+      "line": "puffer",
       "accentHex": "#897CAE",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -555,6 +584,7 @@
       "slug": "silver-1290",
       "name": "Puffer Bag (Silver)",
       "colour": "Silver",
+      "line": "puffer",
       "accentHex": null,
       "resolutionGrade": "production",
       "hangPoint": [
@@ -574,6 +604,7 @@
       "slug": "lavender-1291",
       "name": "Puffer Bag (Lavender)",
       "colour": "Lavender",
+      "line": "kids",
       "accentHex": "#8670A7",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -593,6 +624,7 @@
       "slug": "lavender-1292",
       "name": "Puffer Bag (Lavender)",
       "colour": "Lavender",
+      "line": "kids",
       "accentHex": "#896E9C",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -612,6 +644,7 @@
       "slug": "lavender-1293",
       "name": "Puffer Bag (Lavender)",
       "colour": "Lavender",
+      "line": "kids",
       "accentHex": "#816AA2",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -631,6 +664,7 @@
       "slug": "lavender-1295",
       "name": "Puffer Bag (Lavender)",
       "colour": "Lavender",
+      "line": "kids",
       "accentHex": "#8069A8",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -650,6 +684,7 @@
       "slug": "blush-pink-1296",
       "name": "Puffer Bag (Blush Pink)",
       "colour": "Blush Pink",
+      "line": "kids",
       "accentHex": "#D24871",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -669,6 +704,7 @@
       "slug": "blush-pink-1297",
       "name": "Puffer Bag (Blush Pink)",
       "colour": "Blush Pink",
+      "line": "kids",
       "accentHex": "#D14471",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -688,6 +724,7 @@
       "slug": "blush-pink-1298",
       "name": "Puffer Bag (Blush Pink)",
       "colour": "Blush Pink",
+      "line": "kids",
       "accentHex": "#CC446F",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -707,6 +744,7 @@
       "slug": "blush-pink-1299",
       "name": "Puffer Bag (Blush Pink)",
       "colour": "Blush Pink",
+      "line": "kids",
       "accentHex": "#C6446F",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -726,6 +764,7 @@
       "slug": "blush-pink-1300",
       "name": "Puffer Bag (Blush Pink)",
       "colour": "Blush Pink",
+      "line": "kids",
       "accentHex": "#C5446C",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -747,6 +786,7 @@
       "slug": "lemon-soda",
       "name": "Silicone Luggage Charm Pouch",
       "colour": "Lemon Soda",
+      "line": "fungoofun",
       "accentHex": "#E8D700",
       "resolutionGrade": "web-ok",
       "hangPoint": [
@@ -764,6 +804,7 @@
       "slug": "strawberry-velvet",
       "name": "Silicone Luggage Charm Pouch",
       "colour": "Strawberry Velvet",
+      "line": "fungoofun",
       "accentHex": "#940406",
       "resolutionGrade": "web-ok",
       "hangPoint": [
@@ -781,6 +822,7 @@
       "slug": "brown-sugar-boba",
       "name": "Silicone Luggage Charm Pouch",
       "colour": "Brown Sugar Boba",
+      "line": "fungoofun",
       "accentHex": "#C75578",
       "resolutionGrade": "web-ok",
       "hangPoint": [
@@ -798,6 +840,7 @@
       "slug": "sea-salt-cream",
       "name": "Silicone Luggage Charm Pouch",
       "colour": "Sea Salt Cream",
+      "line": "fungoofun",
       "accentHex": "#044FB2",
       "resolutionGrade": "web-ok",
       "hangPoint": [
@@ -815,6 +858,7 @@
       "slug": "knockout-orange",
       "name": "Boxing Glove Crossbody Pouch",
       "colour": "Flame Orange",
+      "line": "fungoofun",
       "accentHex": "#AB2110",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -832,6 +876,7 @@
       "slug": "knockout-mini",
       "name": "Boxing Glove Crossbody Pouch",
       "colour": "Flame Orange",
+      "line": "fungoofun",
       "accentHex": "#AC2210",
       "resolutionGrade": "production",
       "hangPoint": [
@@ -849,6 +894,7 @@
       "slug": "lacquer-mini",
       "name": "Embossed Mini Top-Handle Bag",
       "colour": "Lacquer Red",
+      "line": "fungoofun",
       "accentHex": "#C31303",
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -866,6 +912,7 @@
       "slug": "macaron-band",
       "name": "Armband Phone Pouch",
       "colour": "Macaron Sand",
+      "line": "fungoofun",
       "accentHex": null,
       "resolutionGrade": "reshoot",
       "hangPoint": [
@@ -883,6 +930,7 @@
       "slug": "charm-set",
       "name": "Decorative Charm Set",
       "colour": "Multi",
+      "line": "fungoofun",
       "accentHex": "#B83F08",
       "resolutionGrade": "reshoot",
       "hangPoint": [

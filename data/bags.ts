@@ -54,6 +54,8 @@ export type Bag = {
   intrinsic: [number, number];
   /** Straight from the catalogue. `reshoot` means it is upscaled — see README. */
   resolutionGrade: 'production' | 'web-ok' | 'reshoot';
+  /** Catalogue line this bag belongs to. Drives the Kids section. */
+  productLine: 'puffer' | 'fungoofun' | 'home' | 'kids';
   colour: string;
   /** Gets its own pinned chapter. */
   chapter: boolean;
@@ -66,7 +68,14 @@ const assets = new Map<string, ManifestBag>(manifest.bags.map((b) => [b.slug, b]
 /** Editorial content, keyed by slug. Merged with measured asset data below. */
 type BagCopy = Omit<
   Bag,
-  'frontImg' | 'chainImg' | 'hangPoint' | 'intrinsic' | 'resolutionGrade' | 'colour' | 'sku'
+  | 'frontImg'
+  | 'chainImg'
+  | 'hangPoint'
+  | 'intrinsic'
+  | 'resolutionGrade'
+  | 'colour'
+  | 'sku'
+  | 'productLine'
 >;
 
 const COPY: BagCopy[] = [
@@ -91,7 +100,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Gathered seams, wipe-clean finish. Rain is not the main character.',
     theme: { bg: '#2F5BFF', frame: '#C6F432', ink: '#FFFFFF', accent: '#FFE066' },
     chainFocus: [50, 18],
-    chapter: true,
+    chapter: false,
     alt: 'Glossy red patent puffer hobo with gathered panels and a single shoulder strap',
   },
   {
@@ -103,7 +112,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Quilted panels, structured base. Slouches on purpose, not by accident.',
     theme: { bg: '#A78BFA', frame: '#FFE066', ink: '#FFFFFF', accent: '#FF8A1F' },
     chainFocus: [50, 16],
-    chapter: true,
+    chapter: false,
     alt: 'Ivory cream quilted puffer Boston bag with short rolled top handles',
   },
   {
@@ -115,7 +124,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Grid quilting, contrast gusset. Reads expensive from across the room.',
     theme: { bg: '#FF4F9A', frame: '#C6F432', ink: '#FFFFFF', accent: '#2F5BFF' },
     chainFocus: [78, 46],
-    chapter: true,
+    chapter: false,
     alt: 'Sage green grid-quilted puffer Boston bag with a blush pink side panel',
   },
   {
@@ -127,7 +136,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Wide mouth, flat base. Swallows a laptop and a change of plans.',
     theme: { bg: '#A78BFA', frame: '#FF4F9A', ink: '#FFFFFF', accent: '#C6F432' },
     chainFocus: [50, 22],
-    chapter: true,
+    chapter: false,
     alt: 'Black high-gloss puffer shopper tote with fuchsia pink shoulder straps and a pink card holder',
   },
   {
@@ -139,7 +148,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Gathered body, one looped handle. A single motion, on and gone.',
     theme: { bg: '#2F5BFF', frame: '#FF8A1F', ink: '#FFFFFF', accent: '#FFE066' },
     chainFocus: [50, 20],
-    chapter: true,
+    chapter: false,
     alt: 'Camel brown ruched puffer hobo bag with a twisted loop handle',
   },
   {
@@ -151,7 +160,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Quilted back panel, single zip. Fits the 15-inch and the gym kit.',
     theme: { bg: '#FF8A1F', frame: '#0E0B1F', ink: '#FFFFFF', accent: '#C6F432' },
     chainFocus: [50, 14],
-    chapter: true,
+    chapter: false,
     alt: 'Black quilted puffer commuter backpack with a vertical orange stripe and padded straps',
   },
 
@@ -321,7 +330,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Dumpling, mooncake, a very small bomb. Swap them around until it looks like you.',
     theme: { bg: '#D22A22', frame: '#3FA34D', ink: '#FFFFFF', accent: '#F7C948' },
     chainFocus: [50, 28],
-    chapter: true,
+    chapter: false,
     alt: 'Red silicone bucket tote with a round cut-out handle and six FunGooFun charms across the front',
   },
   {
@@ -345,7 +354,7 @@ const COPY: BagCopy[] = [
     flipLine: 'The heart charm unclips. The shine does not.',
     theme: { bg: '#9B6FA6', frame: '#8ABF56', ink: '#FFFFFF', accent: '#8ABF56' },
     chainFocus: [50, 26],
-    chapter: false,
+    chapter: true,
     alt: 'Translucent lilac inflatable quilted handbag with glitter handles, a detachable strap and a silver heart charm',
   },
   {
@@ -357,7 +366,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Sequin star on a cord, silver on silver, nothing subtle.',
     theme: { bg: '#959996', frame: '#B956BF', ink: '#FFFFFF', accent: '#B956BF' },
     chainFocus: [50, 26],
-    chapter: false,
+    chapter: true,
     alt: 'Mirror silver inflatable quilted handbag with twin glitter handles, a detachable strap and a silver star charm',
   },
   {
@@ -381,7 +390,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Press the air out and it folds into a coat pocket.',
     theme: { bg: '#90989E', frame: '#BF6256', ink: '#FFFFFF', accent: '#BF6256' },
     chainFocus: [50, 26],
-    chapter: false,
+    chapter: true,
     alt: 'Large mirror silver inflatable bubble-grid shopper tote with webbing shoulder straps and a heart charm',
   },
   {
@@ -393,7 +402,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Thin webbing strap, silver heart, nothing else to think about.',
     theme: { bg: '#9055AB', frame: '#95BF56', ink: '#FFFFFF', accent: '#95BF56' },
     chainFocus: [50, 26],
-    chapter: false,
+    chapter: true,
     alt: 'Small lavender inflatable square crossbody bag with a thin webbing strap and a silver heart charm',
   },
   {
@@ -405,7 +414,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Fits the essentials and absolutely nothing you do not need.',
     theme: { bg: '#868A8E', frame: '#BF6356', ink: '#FFFFFF', accent: '#BF6356' },
     chainFocus: [50, 26],
-    chapter: false,
+    chapter: true,
     alt: 'Small mirror silver inflatable square crossbody bag with a thin strap and a silver heart charm',
   },
   {
@@ -417,7 +426,7 @@ const COPY: BagCopy[] = [
     flipLine: 'Every diamond is knotted by hand. The texture is the entire point.',
     theme: { bg: '#9891B3', frame: '#BFB556', ink: '#FFFFFF', accent: '#BFB556' },
     chainFocus: [50, 26],
-    chapter: false,
+    chapter: true,
     alt: 'Large translucent lilac inflatable shopper with hand-knotted diamond smocking, eyelet webbing handles and a star charm',
   },
   {
@@ -558,6 +567,7 @@ function merge(copy: BagCopy): Bag {
     hangPoint: asset.hangPoint as [number, number],
     intrinsic: asset.intrinsic as [number, number],
     resolutionGrade: asset.resolutionGrade as Bag['resolutionGrade'],
+    productLine: (asset.line ?? 'puffer') as Bag['productLine'],
   };
 }
 
@@ -565,6 +575,12 @@ export const BAGS: Bag[] = COPY.map(merge);
 
 /** Only these get a pinned 400vh act. Order here is the order on the page. */
 export const CHAPTERS: Bag[] = BAGS.filter((b) => b.chapter);
+
+/** The children's line, rendered as its own section rather than in the pile. */
+export const KIDS: Bag[] = BAGS.filter((b) => b.productLine === 'kids');
+
+/** Everything that is not a kids bag, for the grown-up line-up. */
+export const ADULT: Bag[] = BAGS.filter((b) => b.productLine !== 'kids');
 
 export const getBag = (slug: string) => BAGS.find((b) => b.slug === slug);
 
