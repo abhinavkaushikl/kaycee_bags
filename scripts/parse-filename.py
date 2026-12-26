@@ -26,7 +26,7 @@ import re
 import sys
 from pathlib import Path
 
-VALID_LINES = {"puffer", "fungoofun", "home"}
+VALID_LINES = {"puffer", "fungoofun", "home", "kids"}
 VALID_SHOT_TYPES = {"product", "lifestyle"}
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 

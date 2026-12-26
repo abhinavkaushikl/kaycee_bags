@@ -80,7 +80,7 @@ for p in manifest: by_sku[p["sku"]]=p
 merged=sorted(by_sku.values(), key=lambda p:p["sku"])
 
 json.dump(dict(generated=time.strftime("%Y-%m-%d"), brand="Kaycee",
-               lines={"puffer":"Puffer Bag Collection","fungoofun":"FunGooFun Accessories","home":"Home & Living"},
+               lines={"puffer":"Puffer Bag Collection","fungoofun":"FunGooFun Accessories","home":"Home & Living","kids":"Kids Collection"},
                count=len(merged), products=merged),
           open(CATALOG,"w"), indent=2)
 print(f"\nDONE {len(manifest)} processed, {len(merged)} total in {time.time()-t0:.0f}s -> {CATALOG}")
