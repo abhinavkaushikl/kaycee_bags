@@ -1,55 +1,78 @@
 {
   "_comment": "Editorial slug <-> catalogue SKU map. Single source of truth for asset filenames. Keep in sync with data/bags.ts and data/charms.ts. Re-run scripts/export-assets.py after editing.",
   "bags": [
-    { "sku": "PTB-ORG-01", "slug": "valencia-orange", "chainCrop": [0.02, 0.1, 0.44, 0.62] },
-    { "sku": "PTB-0120",   "slug": "cherry-gloss" },
-    { "sku": "PTB-CRM-01", "slug": "butter-boston" },
-    { "sku": "PTB-SGE-02", "slug": "sage-mode" },
-    { "sku": "PTB-BLK-01", "slug": "night-shift" },
-    { "sku": "PTB-TAN-02", "slug": "caramel-swirl" },
-    { "sku": "PBP-0065",   "slug": "blackout-pack" },
-    { "sku": "PTB-TAN-01", "slug": "amber-pleat" },
-    { "sku": "PTB-TAN-03", "slug": "copper-chain", "chainCrop": [0.55, 0.18, 1.0, 0.7] },
-    { "sku": "PTB-0108",   "slug": "scarlet-pillow" },
-    { "sku": "PTB-0122",   "slug": "ribbon-drop" },
-    { "sku": "PTB-0133",   "slug": "petal-red" },
-    { "sku": "PTB-0134",   "slug": "crimson-bloom" },
-    { "sku": "PTB-0136",   "slug": "quilt-stack" },
-    { "sku": "PTB-PNK-01", "slug": "blush-boston" },
-    { "sku": "PTB-PNK-02", "slug": "rose-cloud" },
-    { "sku": "PTB-PNK-03", "slug": "nude-bucket" },
-    { "sku": "PTB-GRN-01", "slug": "sage-grid" },
-    { "sku": "PTB-GRN-02", "slug": "green-room" },
-    { "sku": "PTB-SGE-01", "slug": "slate-twin" },
-    { "sku": "FGF-TOT-01", "slug": "festive-tote" },
-    { "sku": "PTB-1284-BBP", "slug": "bubblegum-pink-1284" },
-    { "sku": "PTB-1284-LP", "slug": "lilac-purple-1284" },
-    { "sku": "PTB-1284-SV", "slug": "silver-1284" },
-    { "sku": "PTB-1285-LP", "slug": "lilac-purple-1285" },
-    { "sku": "PTB-1285-SV", "slug": "silver-1285" },
-    { "sku": "PTB-1289-LV", "slug": "lavender-1289" },
-    { "sku": "PTB-1289-SV", "slug": "silver-1289" },
-    { "sku": "PTB-1290-LP", "slug": "lilac-purple-1290" },
-    { "sku": "PTB-1290-SV", "slug": "silver-1290" },
-    { "sku": "PTB-1291-STD", "slug": "lavender-1291" },
-    { "sku": "PTB-1292-STD", "slug": "lavender-1292" },
-    { "sku": "PTB-1293-STD", "slug": "lavender-1293" },
-    { "sku": "PTB-1295-STD", "slug": "lavender-1295" },
-    { "sku": "PTB-1296-STD", "slug": "blush-pink-1296" },
-    { "sku": "PTB-1297-STD", "slug": "blush-pink-1297" },
-    { "sku": "PTB-1298-STD", "slug": "blush-pink-1298" },
-    { "sku": "PTB-1299-STD", "slug": "blush-pink-1299" },
-    { "sku": "PTB-1300-STD", "slug": "blush-pink-1300" }
+    {
+      "sku": "PTB-1284-BBP",
+      "slug": "bubblegum-pink-1284"
+    },
+    {
+      "sku": "PTB-1284-LP",
+      "slug": "lilac-purple-1284"
+    },
+    {
+      "sku": "PTB-1284-SV",
+      "slug": "silver-1284"
+    },
+    {
+      "sku": "PTB-1285-LP",
+      "slug": "lilac-purple-1285"
+    },
+    {
+      "sku": "PTB-1285-SV",
+      "slug": "silver-1285"
+    },
+    {
+      "sku": "PTB-1289-LV",
+      "slug": "lavender-1289"
+    },
+    {
+      "sku": "PTB-1289-SV",
+      "slug": "silver-1289"
+    },
+    {
+      "sku": "PTB-1290-LP",
+      "slug": "lilac-purple-1290"
+    },
+    {
+      "sku": "PTB-1290-SV",
+      "slug": "silver-1290"
+    },
+    {
+      "sku": "PTB-1291-STD",
+      "slug": "lavender-1291"
+    },
+    {
+      "sku": "PTB-1292-STD",
+      "slug": "lavender-1292"
+    },
+    {
+      "sku": "PTB-1293-STD",
+      "slug": "lavender-1293"
+    },
+    {
+      "sku": "PTB-1295-STD",
+      "slug": "lavender-1295"
+    },
+    {
+      "sku": "PTB-1296-STD",
+      "slug": "blush-pink-1296"
+    },
+    {
+      "sku": "PTB-1297-STD",
+      "slug": "blush-pink-1297"
+    },
+    {
+      "sku": "PTB-1298-STD",
+      "slug": "blush-pink-1298"
+    },
+    {
+      "sku": "PTB-1299-STD",
+      "slug": "blush-pink-1299"
+    },
+    {
+      "sku": "PTB-1300-STD",
+      "slug": "blush-pink-1300"
+    }
   ],
-  "charms": [
-    { "sku": "FGF-CHM-01",  "slug": "lemon-soda" },
-    { "sku": "FGF-CHM-02",  "slug": "strawberry-velvet" },
-    { "sku": "FGF-CHM-03",  "slug": "brown-sugar-boba" },
-    { "sku": "FGF-CHM-04",  "slug": "sea-salt-cream" },
-    { "sku": "FGF-BXG-01",  "slug": "knockout-orange" },
-    { "sku": "FGF-BXG-02",  "slug": "knockout-mini" },
-    { "sku": "FGF-MIN-01",  "slug": "lacquer-mini" },
-    { "sku": "FGF-ARM-01",  "slug": "macaron-band" },
-    { "sku": "FGF-CHM-SET", "slug": "charm-set" }
-  ]
+  "charms": []
 }

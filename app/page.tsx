@@ -6,7 +6,6 @@ import { BagBrowser } from '@/components/ui/BagBrowser';
 import { BottomHud } from '@/components/ui/BottomHud';
 import { Preloader } from '@/components/Preloader';
 import { SpringCursor } from '@/components/SpringCursor';
-import { CharmStory } from '@/components/charms/CharmStory';
 import { KidsSection } from '@/components/kids/KidsSection';
 import { PhaseStub } from '@/components/PhaseStub';
 
@@ -37,8 +36,6 @@ export default function Page() {
             />
           );
         })}
-
-        <CharmStory />
 
         <KidsSection />
 

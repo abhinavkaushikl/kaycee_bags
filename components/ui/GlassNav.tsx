@@ -18,8 +18,7 @@ import { Magnetic } from './Magnetic';
 
 const LINKS = [
   { label: 'Home', href: '#top' },
-  { label: 'Bags', href: '#chapter-valencia-orange' },
-  { label: 'Charms', href: '#charms' },
+  { label: 'Bags', href: '#chapter-bubblegum-pink-1284' },
   { label: 'Kids', href: '#kids' },
   { label: 'Story', href: '#story' },
   { label: 'Shop', href: '#shop' },
