@@ -110,15 +110,6 @@ export const MAGNET = {
   catchUp: SPRINGS.snappy.catchUp,
 } as const;
 
-/** The scroll-velocity-reactive ticker in the bottom HUD. */
-export const TICKER = {
-  /** Seconds for one full loop at rest. */
-  baseDuration: 26,
-  /** Velocity multiplier — scrolling hard speeds the ticker up and can flip it. */
-  velocityBoost: 0.055,
-  maxMultiplier: 5,
-} as const;
-
 /** Headline reaction to scroll velocity. */
 export const HEADLINE = {
   skewPerVelocity: 0.055,

@@ -78,14 +78,6 @@ export function GlassNav() {
 
           <span className="mx-2 hidden h-5 w-px bg-white/18 md:block" aria-hidden="true" />
 
-          <a
-            href="#login"
-            className="hidden rounded-full px-3 py-1.5 text-[13px] font-medium tracking-[-0.02em] text-white/75 transition-colors duration-500 hover:text-white md:block"
-            style={{ transitionTimingFunction: EASE }}
-          >
-            Login
-          </a>
-
           <span className="hidden md:block">
             <PillCta href="#shop" magnetic={false} className="py-1.5 pl-5 pr-1.5 text-[12px]">
               Get your bag
@@ -154,9 +146,6 @@ export function GlassNav() {
             <PillCta href="#shop" magnetic={false} onClick={() => setOpen(false)}>
               Get your bag
             </PillCta>
-            <a href="#login" className="kc-body text-sm text-white/70">
-              Login
-            </a>
           </div>
         </div>
       </div>

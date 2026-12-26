@@ -1,11 +1,11 @@
 'use client';
 
 /**
- * Bottom HUD: pause/play, whole-page scroll progress, ticker.
+ * Bottom HUD: pause/play and whole-page scroll progress.
  *
  * The pause button is real — it stops every ambient subscriber on the shared
- * ticker, the ticker tween and the pendulum sway. Scrubbed scroll animation
- * keeps responding, because that is the user driving, not the page.
+ * ticker and the pendulum sway. Scrubbed scroll animation keeps responding,
+ * because that is the user driving, not the page.
  *
  * The progress fill is a scaleX on a pre-laid-out bar, so it never touches
  * layout; the value comes off the shared frame rather than a scroll listener.
@@ -19,11 +19,10 @@ import { useChapter } from '@/components/providers/ChapterProvider';
 import { CHAPTERS } from '@/data/bags';
 import { Pause, Play } from './icons';
 import { Magnetic } from './Magnetic';
-import { Ticker } from './Ticker';
 
 export function BottomHud() {
   const fillRef = useRef<HTMLSpanElement>(null);
-  const { subscribe, paused, setPaused, reducedMotion } = useMotion();
+  const { subscribe, paused, setPaused } = useMotion();
   const { index } = useChapter();
 
   useEffect(() => {
@@ -71,17 +70,6 @@ export function BottomHud() {
               style={{ background: 'var(--bag-accent)' }}
             />
           </div>
-        </div>
-
-        {/* Ticker takes the rest of the bar. */}
-        <div className="min-w-0 flex-1">
-          {reducedMotion ? (
-            <p className="kc-eyebrow truncate text-white/60">
-              BAGS ADOPTED // CHARMS CLIPPED // VIBES CHECKED
-            </p>
-          ) : (
-            <Ticker />
-          )}
         </div>
       </div>
     </div>
