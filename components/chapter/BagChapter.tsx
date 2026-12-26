@@ -39,7 +39,8 @@ import { CHAPTER, HEADLINE, IMPACT, PARALLAX, PENDULUM } from '@/physics.config'
 import { ChapterHeadline } from './ChapterHeadline';
 import { Callouts, CalloutLabels, DEFAULT_CALLOUTS } from './Callouts';
 import { Strap } from './Strap';
-import { PillCta } from '@/components/ui/PillCta';
+import { WhatsAppCta } from '@/components/ui/WhatsAppCta';
+import { bagOrderUrl } from '@/lib/whatsapp';
 
 type Props = {
   bag: Bag;
@@ -690,7 +691,9 @@ export function BagChapter({
             </div>
 
             <div className="pointer-events-auto mt-4">
-              <PillCta href={`#shop-${bag.slug}`}>Shop {bag.nameTop.toLowerCase()}</PillCta>
+              <WhatsAppCta href={bagOrderUrl(bag)} label={`Order the ${bag.nameTop.toLowerCase()}`}>
+                Shop {bag.nameTop.toLowerCase()}
+              </WhatsAppCta>
             </div>
           </div>
 

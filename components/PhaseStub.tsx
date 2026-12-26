@@ -12,6 +12,8 @@
 
 import { BAGS, CHAPTERS } from '@/data/bags';
 import { PillCta } from '@/components/ui/PillCta';
+import { WhatsAppCta } from '@/components/ui/WhatsAppCta';
+import { GENERAL_ORDER_URL, ORDER_NUMBER_DISPLAY } from '@/lib/whatsapp';
 
 const QUEUE = [
   {
@@ -57,12 +59,24 @@ export function PhaseStub() {
           ))}
         </ul>
 
-        <div className="mt-16 flex flex-wrap items-center gap-4">
-          <PillCta href="#top">Back to the top</PillCta>
-          <span className="kc-body text-[13px] text-white/35">
-            Flip <code className="text-white/55">chapter: true</code> in data/bags.ts to add an act.
-            Each one pins for 400vh.
-          </span>
+        <div className="mt-16">
+          <p className="kc-body max-w-[46ch] text-[15px] text-white/55">
+            Orders go through WhatsApp. Tell us which bag and which colour, and we will take
+            it from there.
+          </p>
+
+          <div className="mt-6 flex flex-wrap items-center gap-4">
+            <WhatsAppCta href={GENERAL_ORDER_URL} label="Order">
+              Order on WhatsApp
+            </WhatsAppCta>
+            <span className="kc-body text-[13px] text-white/35">{ORDER_NUMBER_DISPLAY}</span>
+          </div>
+
+          <div className="mt-10">
+            <PillCta href="#top" variant="ghost">
+              Back to the top
+            </PillCta>
+          </div>
         </div>
       </div>
     </section>

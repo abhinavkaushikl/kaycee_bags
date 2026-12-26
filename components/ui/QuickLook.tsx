@@ -19,7 +19,8 @@ import { useEffect } from 'react';
 import type { Bag } from '@/data/bags';
 import { useMotion } from '@/components/providers/MotionProvider';
 import { SPRINGS } from '@/physics.config';
-import { PillCta } from './PillCta';
+import { WhatsAppCta } from './WhatsAppCta';
+import { bagOrderUrl } from '@/lib/whatsapp';
 
 const spring = {
   type: 'spring' as const,
@@ -132,9 +133,13 @@ export function QuickLook({ bag, onClose }: { bag: Bag | null; onClose: () => vo
                 </div>
 
                 <div className="flex flex-wrap items-center gap-3">
-                  <PillCta href={`#shop-${bag.slug}`} magnetic={false}>
+                  <WhatsAppCta
+                    href={bagOrderUrl(bag)}
+                    label={`Order the ${bag.nameTop.toLowerCase()}`}
+                    magnetic={false}
+                  >
                     Shop {bag.nameTop.toLowerCase()}
-                  </PillCta>
+                  </WhatsAppCta>
                   <button
                     type="button"
                     onClick={onClose}

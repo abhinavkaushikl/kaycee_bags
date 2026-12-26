@@ -13,7 +13,8 @@ import { useEffect, useId, useState } from 'react';
 
 import { useMotion } from '@/components/providers/MotionProvider';
 import { MenuBars } from './icons';
-import { PillCta } from './PillCta';
+import { WhatsAppCta } from './WhatsAppCta';
+import { GENERAL_ORDER_URL } from '@/lib/whatsapp';
 import { Magnetic } from './Magnetic';
 
 const LINKS = [
@@ -79,9 +80,14 @@ export function GlassNav() {
           <span className="mx-2 hidden h-5 w-px bg-white/18 md:block" aria-hidden="true" />
 
           <span className="hidden md:block">
-            <PillCta href="#shop" magnetic={false} className="py-1.5 pl-5 pr-1.5 text-[12px]">
+            <WhatsAppCta
+              href={GENERAL_ORDER_URL}
+              label="Order"
+              magnetic={false}
+              className="py-1.5 pl-5 pr-1.5 text-[12px]"
+            >
               Get your bag
-            </PillCta>
+            </WhatsAppCta>
           </span>
 
           {/* Mobile trigger */}
@@ -143,9 +149,14 @@ export function GlassNav() {
               transition: `transform 800ms ${EASE} 420ms, opacity 800ms ${EASE} 420ms`,
             }}
           >
-            <PillCta href="#shop" magnetic={false} onClick={() => setOpen(false)}>
+            <WhatsAppCta
+              href={GENERAL_ORDER_URL}
+              label="Order"
+              magnetic={false}
+              onClick={() => setOpen(false)}
+            >
               Get your bag
-            </PillCta>
+            </WhatsAppCta>
           </div>
         </div>
       </div>
