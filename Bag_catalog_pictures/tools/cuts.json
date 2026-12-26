@@ -574,5 +574,293 @@
   ],
   "w": 350,
   "h": 285
+ },
+ {
+  "id": "PTB-1284-BBP",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Bubblegum Pink",
+  "name": "Puffer Bag (Bubblegum Pink)",
+  "src": "PTB-1284-BBP_puffer_BubblegumPink_product.jpg",
+  "box": [
+   0,
+   0,
+   1280,
+   1280
+  ],
+  "w": 1280,
+  "h": 1280
+ },
+ {
+  "id": "PTB-1284-LP",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Lilac Purple",
+  "name": "Puffer Bag (Lilac Purple)",
+  "src": "PTB-1284-LP_puffer_LilacPurple_product.jpg",
+  "box": [
+   0,
+   0,
+   1250,
+   1250
+  ],
+  "w": 1250,
+  "h": 1250
+ },
+ {
+  "id": "PTB-1284-SV",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Silver",
+  "name": "Puffer Bag (Silver)",
+  "src": "PTB-1284-SV_puffer_Silver_product.jpg",
+  "box": [
+   0,
+   0,
+   1280,
+   1280
+  ],
+  "w": 1280,
+  "h": 1280
+ },
+ {
+  "id": "PTB-1285-LP",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Lilac Purple",
+  "name": "Puffer Bag (Lilac Purple)",
+  "src": "PTB-1285-LP_puffer_LilacPurple_product.jpg",
+  "box": [
+   0,
+   0,
+   1149,
+   1148
+  ],
+  "w": 1149,
+  "h": 1148
+ },
+ {
+  "id": "PTB-1285-SV",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Silver",
+  "name": "Puffer Bag (Silver)",
+  "src": "PTB-1285-SV_puffer_Silver_product.jpg",
+  "box": [
+   0,
+   0,
+   1280,
+   1280
+  ],
+  "w": 1280,
+  "h": 1280
+ },
+ {
+  "id": "PTB-1289-LV",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Lavender",
+  "name": "Puffer Bag (Lavender)",
+  "src": "PTB-1289-LV_puffer_Lavender_product.jpg",
+  "box": [
+   0,
+   0,
+   1280,
+   1280
+  ],
+  "w": 1280,
+  "h": 1280
+ },
+ {
+  "id": "PTB-1289-SV",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Silver",
+  "name": "Puffer Bag (Silver)",
+  "src": "PTB-1289-SV_puffer_Silver_product.jpg",
+  "box": [
+   0,
+   0,
+   1280,
+   1280
+  ],
+  "w": 1280,
+  "h": 1280
+ },
+ {
+  "id": "PTB-1290-LP",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Lilac Purple",
+  "name": "Puffer Bag (Lilac Purple)",
+  "src": "PTB-1290-LP_puffer_LilacPurple_product.jpg",
+  "box": [
+   0,
+   0,
+   2048,
+   2048
+  ],
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "id": "PTB-1290-SV",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Silver",
+  "name": "Puffer Bag (Silver)",
+  "src": "PTB-1290-SV_puffer_Silver_product.jpg",
+  "box": [
+   0,
+   0,
+   2048,
+   2048
+  ],
+  "w": 2048,
+  "h": 2048
+ },
+ {
+  "id": "PTB-1291-STD",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Lavender",
+  "name": "Puffer Bag (Lavender)",
+  "src": "PTB-1291-STD_puffer_Lavender_product.jpg",
+  "box": [
+   0,
+   0,
+   1000,
+   1000
+  ],
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "id": "PTB-1292-STD",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Lavender",
+  "name": "Puffer Bag (Lavender)",
+  "src": "PTB-1292-STD_puffer_Lavender_product.jpg",
+  "box": [
+   0,
+   0,
+   1000,
+   1000
+  ],
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "id": "PTB-1293-STD",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Lavender",
+  "name": "Puffer Bag (Lavender)",
+  "src": "PTB-1293-STD_puffer_Lavender_product.jpg",
+  "box": [
+   0,
+   0,
+   1000,
+   1000
+  ],
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "id": "PTB-1295-STD",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Lavender",
+  "name": "Puffer Bag (Lavender)",
+  "src": "PTB-1295-STD_puffer_Lavender_product.jpg",
+  "box": [
+   0,
+   0,
+   1000,
+   1000
+  ],
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "id": "PTB-1296-STD",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Blush Pink",
+  "name": "Puffer Bag (Blush Pink)",
+  "src": "PTB-1296-STD_puffer_BlushPink_product.jpg",
+  "box": [
+   0,
+   0,
+   1000,
+   1000
+  ],
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "id": "PTB-1297-STD",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Blush Pink",
+  "name": "Puffer Bag (Blush Pink)",
+  "src": "PTB-1297-STD_puffer_BlushPink_product.jpg",
+  "box": [
+   0,
+   0,
+   1000,
+   1000
+  ],
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "id": "PTB-1298-STD",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Blush Pink",
+  "name": "Puffer Bag (Blush Pink)",
+  "src": "PTB-1298-STD_puffer_BlushPink_product.jpg",
+  "box": [
+   0,
+   0,
+   1000,
+   1000
+  ],
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "id": "PTB-1299-STD",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Blush Pink",
+  "name": "Puffer Bag (Blush Pink)",
+  "src": "PTB-1299-STD_puffer_BlushPink_product.jpg",
+  "box": [
+   0,
+   0,
+   1000,
+   1000
+  ],
+  "w": 1000,
+  "h": 1000
+ },
+ {
+  "id": "PTB-1300-STD",
+  "kind": "product",
+  "line": "puffer",
+  "color": "Blush Pink",
+  "name": "Puffer Bag (Blush Pink)",
+  "src": "PTB-1300-STD_puffer_BlushPink_product.jpg",
+  "box": [
+   0,
+   0,
+   1000,
+   1000
+  ],
+  "w": 1000,
+  "h": 1000
  }
 ]

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "bags": [
     {
       "sku": "PTB-ORG-01",
@@ -395,6 +395,348 @@
         1202
       ],
       "front": "/bags/bag-festive-tote-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1284-BBP",
+      "slug": "bubblegum-pink-1284",
+      "name": "Puffer Bag (Bubblegum Pink)",
+      "colour": "Bubblegum Pink",
+      "accentHex": "#D75067",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.647,
+        0.0044
+      ],
+      "intrinsic": [
+        738,
+        916
+      ],
+      "front": "/bags/bag-bubblegum-pink-1284-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1284-LP",
+      "slug": "lilac-purple-1284",
+      "name": "Puffer Bag (Lilac Purple)",
+      "colour": "Lilac Purple",
+      "accentHex": "#8851A5",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.6609,
+        0.0463
+      ],
+      "intrinsic": [
+        758,
+        1381
+      ],
+      "front": "/bags/bag-lilac-purple-1284-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1284-SV",
+      "slug": "silver-1284",
+      "name": "Puffer Bag (Silver)",
+      "colour": "Silver",
+      "accentHex": null,
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.5703,
+        0.0028
+      ],
+      "intrinsic": [
+        728,
+        1400
+      ],
+      "front": "/bags/bag-silver-1284-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1285-LP",
+      "slug": "lilac-purple-1285",
+      "name": "Puffer Bag (Lilac Purple)",
+      "colour": "Lilac Purple",
+      "accentHex": "#8F539B",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.4633,
+        0.0013
+      ],
+      "intrinsic": [
+        1060,
+        1400
+      ],
+      "front": "/bags/bag-lilac-purple-1285-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1285-SV",
+      "slug": "silver-1285",
+      "name": "Puffer Bag (Silver)",
+      "colour": "Silver",
+      "accentHex": null,
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.5014,
+        0.0014
+      ],
+      "intrinsic": [
+        1049,
+        1400
+      ],
+      "front": "/bags/bag-silver-1285-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1289-LV",
+      "slug": "lavender-1289",
+      "name": "Puffer Bag (Lavender)",
+      "colour": "Lavender",
+      "accentHex": "#8C50A5",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.3876,
+        0.0036
+      ],
+      "intrinsic": [
+        792,
+        563
+      ],
+      "front": "/bags/bag-lavender-1289-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1289-SV",
+      "slug": "silver-1289",
+      "name": "Puffer Bag (Silver)",
+      "colour": "Silver",
+      "accentHex": null,
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.442,
+        0.0013
+      ],
+      "intrinsic": [
+        754,
+        1400
+      ],
+      "front": "/bags/bag-silver-1289-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1290-LP",
+      "slug": "lilac-purple-1290",
+      "name": "Puffer Bag (Lilac Purple)",
+      "colour": "Lilac Purple",
+      "accentHex": "#897CAE",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.4935,
+        0.0017
+      ],
+      "intrinsic": [
+        1080,
+        1400
+      ],
+      "front": "/bags/bag-lilac-purple-1290-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1290-SV",
+      "slug": "silver-1290",
+      "name": "Puffer Bag (Silver)",
+      "colour": "Silver",
+      "accentHex": null,
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.5108,
+        0.0011
+      ],
+      "intrinsic": [
+        1055,
+        1400
+      ],
+      "front": "/bags/bag-silver-1290-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1291-STD",
+      "slug": "lavender-1291",
+      "name": "Puffer Bag (Lavender)",
+      "colour": "Lavender",
+      "accentHex": "#8670A7",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.4863,
+        0.0014
+      ],
+      "intrinsic": [
+        980,
+        1400
+      ],
+      "front": "/bags/bag-lavender-1291-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1292-STD",
+      "slug": "lavender-1292",
+      "name": "Puffer Bag (Lavender)",
+      "colour": "Lavender",
+      "accentHex": "#896E9C",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.5759,
+        0.0015
+      ],
+      "intrinsic": [
+        1081,
+        1341
+      ],
+      "front": "/bags/bag-lavender-1292-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1293-STD",
+      "slug": "lavender-1293",
+      "name": "Puffer Bag (Lavender)",
+      "colour": "Lavender",
+      "accentHex": "#816AA2",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.7209,
+        0.0593
+      ],
+      "intrinsic": [
+        661,
+        1062
+      ],
+      "front": "/bags/bag-lavender-1293-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1295-STD",
+      "slug": "lavender-1295",
+      "name": "Puffer Bag (Lavender)",
+      "colour": "Lavender",
+      "accentHex": "#8069A8",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.469,
+        0.004
+      ],
+      "intrinsic": [
+        903,
+        747
+      ],
+      "front": "/bags/bag-lavender-1295-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1296-STD",
+      "slug": "blush-pink-1296",
+      "name": "Puffer Bag (Blush Pink)",
+      "colour": "Blush Pink",
+      "accentHex": "#D24871",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.4012,
+        0.0022
+      ],
+      "intrinsic": [
+        921,
+        1363
+      ],
+      "front": "/bags/bag-blush-pink-1296-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1297-STD",
+      "slug": "blush-pink-1297",
+      "name": "Puffer Bag (Blush Pink)",
+      "colour": "Blush Pink",
+      "accentHex": "#D14471",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.7915,
+        0.0415
+      ],
+      "intrinsic": [
+        710,
+        698
+      ],
+      "front": "/bags/bag-blush-pink-1297-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1298-STD",
+      "slug": "blush-pink-1298",
+      "name": "Puffer Bag (Blush Pink)",
+      "colour": "Blush Pink",
+      "accentHex": "#CC446F",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.6198,
+        0.0087
+      ],
+      "intrinsic": [
+        718,
+        1263
+      ],
+      "front": "/bags/bag-blush-pink-1298-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1299-STD",
+      "slug": "blush-pink-1299",
+      "name": "Puffer Bag (Blush Pink)",
+      "colour": "Blush Pink",
+      "accentHex": "#C6446F",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.5097,
+        0.0014
+      ],
+      "intrinsic": [
+        899,
+        1400
+      ],
+      "front": "/bags/bag-blush-pink-1299-front.png",
+      "chain": null,
+      "chainFallback": "css-crop"
+    },
+    {
+      "sku": "PTB-1300-STD",
+      "slug": "blush-pink-1300",
+      "name": "Puffer Bag (Blush Pink)",
+      "colour": "Blush Pink",
+      "accentHex": "#C5446C",
+      "resolutionGrade": "production",
+      "hangPoint": [
+        0.4614,
+        0.0015
+      ],
+      "intrinsic": [
+        1231,
+        1329
+      ],
+      "front": "/bags/bag-blush-pink-1300-front.png",
       "chain": null,
       "chainFallback": "css-crop"
     }
