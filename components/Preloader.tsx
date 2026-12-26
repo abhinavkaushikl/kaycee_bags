@@ -16,7 +16,19 @@ import { useEffect, useRef, useState } from 'react';
 import { gsap } from '@/lib/gsap';
 import { useMotion } from '@/components/providers/MotionProvider';
 
-export function Preloader({ heroImage }: { heroImage: string }) {
+type Props = {
+  /**
+   * The hero's optimised source, built with getImageProps in app/page.tsx so
+   * this warms the very file the first chapter goes on to render. Pointed at
+   * the raw public path it downloaded the full-size PNG a second time, and
+   * held the reveal until it arrived.
+   */
+  heroImage: string;
+  heroSrcSet?: string;
+  heroSizes?: string;
+};
+
+export function Preloader({ heroImage, heroSrcSet, heroSizes }: Props) {
   const panelRef = useRef<HTMLDivElement>(null);
   const counterRef = useRef<HTMLSpanElement>(null);
   const markRef = useRef<HTMLSpanElement>(null);
@@ -86,6 +98,9 @@ export function Preloader({ heroImage }: { heroImage: string }) {
     }
 
     const img = new window.Image();
+    // Both before `src`: the browser picks its candidate the moment src is set.
+    if (heroSizes) img.sizes = heroSizes;
+    if (heroSrcSet) img.srcset = heroSrcSet;
     img.src = heroImage;
     const settle = () => {
       gsap.to(target, { value: 100, duration: 0.3, ease: 'kaycei', onComplete: finish });
@@ -106,7 +121,7 @@ export function Preloader({ heroImage }: { heroImage: string }) {
       follow.kill();
       gsap.killTweensOf([progress, target]);
     };
-  }, [heroImage, setReady, reducedMotion]);
+  }, [heroImage, heroSrcSet, heroSizes, setReady, reducedMotion]);
 
   if (done) return null;
 

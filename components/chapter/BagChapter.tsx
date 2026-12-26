@@ -579,7 +579,7 @@ export function BagChapter({
                           alt={bag.alt}
                           width={bag.intrinsic[0]}
                           height={bag.intrinsic[1]}
-                          priority={priority}
+                          preload={priority}
                           // Explicit, not just implied by `priority`: this is
                           // the LCP element on mobile and Next asks for it.
                           loading={priority ? 'eager' : undefined}

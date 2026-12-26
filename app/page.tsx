@@ -1,3 +1,5 @@
+import { getImageProps } from 'next/image';
+
 import { CHAPTERS, chapterIndex } from '@/data/bags';
 import { ChapterProvider } from '@/components/providers/ChapterProvider';
 import { BagChapter } from '@/components/chapter/BagChapter';
@@ -18,9 +20,24 @@ import { PhaseStub } from '@/components/PhaseStub';
 const ACTS = CHAPTERS;
 
 export default function Page() {
+  const hero = ACTS[0];
+  // `sizes` has to match the chapter's own, or the preloader warms a file the
+  // page never requests and the hero is fetched twice.
+  const { props: heroImg } = getImageProps({
+    src: hero.frontImg,
+    alt: '',
+    width: hero.intrinsic[0],
+    height: hero.intrinsic[1],
+    sizes: '(max-width: 768px) 78vw, 46vw',
+  });
+
   return (
     <ChapterProvider>
-      <Preloader heroImage={ACTS[0].frontImg} />
+      <Preloader
+        heroImage={heroImg.src}
+        heroSrcSet={heroImg.srcSet}
+        heroSizes={heroImg.sizes}
+      />
 
       <main id="top">
         {ACTS.map((bag, i) => {
