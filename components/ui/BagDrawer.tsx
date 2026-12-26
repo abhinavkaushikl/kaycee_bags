@@ -138,7 +138,7 @@ export function BagDrawer({
                 </p>
                 <p className="kc-eyebrow mt-2 text-white/45">
                   {hovered.colour}
-                  {hasAct(hovered) ? ` · Act ${chapterIndex(hovered.slug)}` : ' · Quick look'}
+                  {hasAct(hovered) ? `, act ${chapterIndex(hovered.slug)}` : ', quick look'}
                 </p>
               </div>
               {pinned && (

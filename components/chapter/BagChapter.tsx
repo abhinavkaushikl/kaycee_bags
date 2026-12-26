@@ -601,7 +601,7 @@ export function BagChapter({
                         >
                           <Image
                             src={chainSrc}
-                            alt={`${bag.nameTop} ${bag.nameBottom} — chain and hardware detail`}
+                            alt={`${bag.nameTop} ${bag.nameBottom}, chain and hardware detail`}
                             width={bag.intrinsic[0]}
                             height={bag.intrinsic[1]}
                             // A back face is still a painted element as far as
@@ -664,7 +664,7 @@ export function BagChapter({
             className="kc-layer-chrome absolute bottom-[calc(var(--hud-height)+9rem)] left-[4vw] max-w-[min(92vw,34ch)] md:bottom-[5svh] md:left-[3vw] md:max-w-[34ch]"
           >
             <h2 id={`chapter-${bag.slug}-title`} className="sr-only">
-              {bag.nameTop} {bag.nameBottom} — {bag.colour}
+              {bag.nameTop} {bag.nameBottom}, {bag.colour}
             </h2>
 
             {/* The mask is exactly one cell tall, and carries the font size so

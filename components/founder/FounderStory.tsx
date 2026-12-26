@@ -51,7 +51,7 @@ export function FounderStory() {
             <div className="space-y-6 self-start">
               <p className="kc-body text-[15px] text-white/60 md:text-[17px]">
                 I finished school, earned my B.Com, and could have settled for a life of
-                numbers. My heart was in fashion, so I followed it &mdash; design school,
+                numbers. My heart was in fashion, so I followed it. Design school,
                 styling, modelling, a few brands, and Bollywood along the way.
               </p>
               <p className="kc-body text-[15px] text-white/60 md:text-[17px]">
@@ -62,7 +62,7 @@ export function FounderStory() {
               </p>
               <p className="kc-body text-[15px] text-white/60 md:text-[17px]">
                 Then came my boldest move: a brand of my own. A bag full of air and full of
-                attitude &mdash; puffy, glossy, impossible to ignore. I make them for women
+                attitude. Puffy, glossy, impossible to ignore. I make them for women
                 and teenagers writing their own next chapter, and for the little ones watching
                 them do it. Never be afraid to take up a little space.
               </p>

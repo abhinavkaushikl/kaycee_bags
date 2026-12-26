@@ -31,7 +31,7 @@ export function KidsSection() {
     >
       <div className="mx-auto min-h-[100dvh] max-w-[1400px] px-4 pb-24 pt-28 md:px-10">
         <p className="kc-eyebrow text-white/40">
-          Kids collection — {KIDS.length} inflatables, bunnies and unicorns
+          Kids collection: {KIDS.length} inflatables, bunnies and unicorns
         </p>
 
         <h2 className="kc-display mt-6 max-w-[12ch] text-[13vw] text-white md:text-[8vw]">

@@ -19,7 +19,7 @@ const display = Inter_Tight({
 });
 
 export const metadata: Metadata = {
-  title: 'KAYCEI — Puffer bags with weight',
+  title: 'KAYCEI: puffer bags with weight',
   description:
     'Inflatable puffer bags and a kids line that fall, swing and settle. Scroll through the KAYCEI line-up.',
   openGraph: {

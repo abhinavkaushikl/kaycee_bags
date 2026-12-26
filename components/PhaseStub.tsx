@@ -32,7 +32,7 @@ export function PhaseStub() {
     >
       <div className="mx-auto min-h-[100dvh] max-w-[1400px] px-4 pb-[calc(var(--hud-height)+6rem)] pt-28 md:px-10">
         <p className="kc-eyebrow text-white/40">
-          {CHAPTERS.length} bags down — the rest of the line-up is next
+          {CHAPTERS.length} bags down, the rest of the line-up is next
         </p>
 
         <h2 className="kc-display mt-6 max-w-[14ch] text-[13vw] text-white md:text-[8vw]">
